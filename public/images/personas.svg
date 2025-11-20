@@ -1,0 +1,54 @@
+<svg width="360" height="360" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="360" rx="48" fill="url(#g0)" />
+  <g filter="url(#f0)">
+    <circle cx="110" cy="152" r="62" fill="url(#g1)" />
+  </g>
+  <g filter="url(#f1)">
+    <circle cx="250" cy="172" r="72" fill="url(#g2)" />
+  </g>
+  <g filter="url(#f2)">
+    <circle cx="175" cy="230" r="58" fill="url(#g3)" />
+  </g>
+  <circle cx="110" cy="142" r="24" fill="#0F172A" />
+  <rect x="86" y="182" width="48" height="24" rx="12" fill="#0F172A" />
+  <circle cx="250" cy="162" r="26" fill="#0F172A" />
+  <rect x="222" y="206" width="56" height="26" rx="13" fill="#0F172A" />
+  <circle cx="175" cy="220" r="22" fill="#0F172A" />
+  <rect x="149" y="256" width="52" height="24" rx="12" fill="#0F172A" />
+  <defs>
+    <linearGradient id="g0" x1="0" y1="0" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B" />
+      <stop offset="1" stop-color="#0B1120" />
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientTransform="translate(110 152) rotate(52.6) scale(74)">
+      <stop stop-color="#2563EB" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0.1" />
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientTransform="translate(250 172) rotate(52.6) scale(84)">
+      <stop stop-color="#7C3AED" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0.1" />
+    </radialGradient>
+    <radialGradient id="g3" cx="0" cy="0" r="1" gradientTransform="translate(175 230) rotate(52.6) scale(68)">
+      <stop stop-color="#22D3EE" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0.1" />
+    </radialGradient>
+    <filter id="f0" x="20" y="62" width="180" height="180" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="14" />
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur" />
+      <feBlend in="SourceGraphic" in2="effect1_backgroundBlur" result="shape" />
+    </filter>
+    <filter id="f1" x="150" y="72" width="200" height="200" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="16" />
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur" />
+      <feBlend in="SourceGraphic" in2="effect1_backgroundBlur" result="shape" />
+    </filter>
+    <filter id="f2" x="97" y="152" width="156" height="156" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="10" />
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur" />
+      <feBlend in="SourceGraphic" in2="effect1_backgroundBlur" result="shape" />
+    </filter>
+  </defs>
+</svg>
